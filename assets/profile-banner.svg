@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+  <title id="title">pxbrar - building things that work</title>
+  <desc id="desc">A dark, colorful banner with an illustrated mini dashboard and the words: Building things that work. Small experiments, useful tools, real-world workflows.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111522"/>
+      <stop offset="1" stop-color="#1d1834"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#75f0c1"/>
+      <stop offset="1" stop-color="#9c8cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="320" rx="26" fill="url(#bg)"/>
+  <circle cx="888" cy="42" r="145" fill="#8b6cff" opacity=".10"/>
+  <circle cx="765" cy="298" r="158" fill="#66e6bd" opacity=".08"/>
+  <path d="M0 267 C170 228 284 323 445 275 S697 225 1000 278" fill="none" stroke="#ffffff" stroke-opacity=".06" stroke-width="2"/>
+  <text x="64" y="78" fill="#8de8cb" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">PXBRAR / PERSONAL CORNER</text>
+  <text x="62" y="153" fill="#f4f3ff" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="47" font-weight="700">Building things that work.</text>
+  <text x="65" y="197" fill="#c4c6d9" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="19">Small experiments, useful tools, real-world workflows.</text>
+  <path d="M65 232 H197" stroke="url(#glow)" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(711 68)">
+    <rect x="0" y="0" width="226" height="185" rx="20" fill="#171b2c" stroke="#ffffff" stroke-opacity=".13"/>
+    <circle cx="22" cy="22" r="4" fill="#ff8e9e"/>
+    <circle cx="37" cy="22" r="4" fill="#ffd477"/>
+    <circle cx="52" cy="22" r="4" fill="#80e3bf"/>
+    <path d="M19 48 H207" stroke="#ffffff" stroke-opacity=".10"/>
+    <rect x="20" y="64" width="83" height="98" rx="12" fill="#23263b"/>
+    <path d="M35 135 L51 113 L65 123 L87 88" fill="none" stroke="url(#glow)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="87" cy="88" r="5" fill="#8de8cb"/>
+    <rect x="118" y="64" width="88" height="42" rx="11" fill="#252940"/>
+    <circle cx="140" cy="85" r="9" fill="#8de8cb" opacity=".95"/>
+    <path d="M157 81 H191 M157 89 H182" stroke="#c4c6d9" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
+    <rect x="118" y="119" width="88" height="43" rx="11" fill="#252940"/>
+    <path d="M135 141 l8 8 15-18" fill="none" stroke="#b6a4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M167 138 H192 M167 146 H185" stroke="#c4c6d9" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <circle cx="676" cy="91" r="5" fill="#8de8cb"/>
+  <circle cx="955" cy="228" r="4" fill="#b6a4ff"/>
+  <circle cx="677" cy="242" r="3" fill="#ffd477"/>
+</svg>
