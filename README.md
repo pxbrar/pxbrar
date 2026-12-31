@@ -1,40 +1,47 @@
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Building things that work: small experiments, useful tools, real-world workflows." width="100%" />
+</p>
+
 <div align="center">
 
-# pxbrar
+### Hey, I'm pxbrar 👋
 
-### Thoughtful software at the intersection of AI, data, and quality engineering.
+**I like making everyday workflows a little less complicated.**
 
-**Make complex workflows clearer. Make useful ideas real.**
+Some days that means digging into data. Some days it's building a small tool, writing tests, or following an idea way too far (hello, SmartTrade-AI).
 
-[Explore my work](https://github.com/pxbrar?tab=repositories) · [Connect on GitHub](https://github.com/pxbrar)
+[🗂️ Browse my projects](https://github.com/pxbrar?tab=repositories) · [💬 Say hi](https://github.com/pxbrar)
 
 </div>
 
 ---
 
-I build across the full journey from **experimentation** to **reliable systems**: exploring applied machine learning, shaping data projects, and making software easier to trust.
+## 🧩 The stuff I tinker with
 
-`APPLIED AI`　`DATA PROJECTS`　`QUALITY ENGINEERING`
+### 📊 Data & side quests
 
-## Selected work
+- [Ontario Employment Lakehouse](https://github.com/pxbrar/ontario-employment-lakehouse) — a project exploring employment data.
+- [SmartTrade-AI](https://github.com/pxbrar/SmartTrade-AI) — my big machine-learning experiment with market forecasting, sentiment, and reinforcement learning.
 
-| Project | Focus |
-| --- | --- |
-| [SmartTrade-AI](https://github.com/pxbrar/SmartTrade-AI) | Machine-learning research combining reinforcement learning, price forecasting, and sentiment analysis. |
-| [Ontario Employment Lakehouse](https://github.com/pxbrar/ontario-employment-lakehouse) | Data engineering around employment datasets and lakehouse workflows. |
-| [Workday Release Regression Pack](https://github.com/pxbrar/workday-release-regression-pack) | A focused regression-testing project for release workflows. |
-| [Benefits Application Test Suite](https://github.com/pxbrar/benefits-application-test-suite) | Test coverage for benefits application flows. |
+### 🛠️ Tools for everyday work
 
-## The build philosophy
+- [Payroll Input Preload Check](https://github.com/pxbrar/payroll-input-preload-check) — checking payroll inputs before they move along.
+- [Time Off Carryover Request](https://github.com/pxbrar/time-off-carryover-request) — a focused flow for time-off carryover.
+- [Community Support Intake](https://github.com/pxbrar/community-support-intake) — making it easier to get support requests in the door.
 
-**Start with a real problem.** Find the signal in the data. Automate the repeatable work. Leave the system better than you found it.
+### 🧪 Making changes safer
+
+- [Workday Release Regression Pack](https://github.com/pxbrar/workday-release-regression-pack) — regression checks for release workflows.
+- [Benefits Application Test Suite](https://github.com/pxbrar/benefits-application-test-suite) — tests for benefits application flows.
 
 ---
 
+## 👋 Pull up a chair
+
+Have a look around the repos. There's a mix of practical tools, experiments, and projects that started with a simple question: **could this work a little better?**
+
 <div align="center">
 
-*Curious by default. Practical by design.*
-
-[All repositories →](https://github.com/pxbrar?tab=repositories)
+*Thanks for stopping by ✨*
 
 </div>
